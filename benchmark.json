@@ -1,0 +1,8 @@
+{
+  "records": 20000,
+  "generation_seconds": 0.914,
+  "validation_and_aggregation_seconds": 0.5239,
+  "total_seconds": 1.4379,
+  "monthly_periods": 36,
+  "note": "Measured on the machine running the benchmark; Streamlit rendering and browser/network time are not included."
+}
